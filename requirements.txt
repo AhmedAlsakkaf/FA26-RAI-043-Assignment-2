@@ -1,0 +1,16 @@
+# Python 3.12
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+nltk
+gensim
+emoji
+matplotlib
+seaborn
+torch            # CPU build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers
+mlflow
+jupyter
+ipykernel
+nbconvert

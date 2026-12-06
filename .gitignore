@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# large / machine-specific outputs (BERT checkpoints ~440 MB each, MLflow artifact store)
+models/
+mlruns/
+mlflow.db
+_smoke/
+_smoke_run.ipynb
